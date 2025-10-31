@@ -1,0 +1,11 @@
+{
+  "deno.path": "/Users/t_sugimura/.local/share/mise/shims/deno",
+  "debug.javascript.defaultRuntimeExecutable": {
+    "pwa-node": "/Users/t_sugimura/.local/share/mise/shims/node"
+  },
+  "go.goroot": "/Users/t_sugimura/.local/share/mise/installs/go/1.25.1",
+  "go.alternateTools": {
+    "go": "/Users/t_sugimura/.local/share/mise/shims/go",
+    "gopls": "/Users/t_sugimura/.local/share/mise/shims/gopls"
+  }
+}
